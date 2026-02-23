@@ -1,0 +1,16 @@
+import random
+
+print ('>>>jogo da adivinhação<<<')
+
+esc = int(input('escolha o número de 1 a 10 para tentar adivinhar '))
+
+jg = random.randint (1,10)
+
+if esc == jg:
+    print ('voçê acertou, o número realmente era {}'.format(jg))
+
+elif esc >10:
+    print('o sua anta, é até 10 só')
+
+else:
+    print('voçê errou burrão, o número era {}'.format(jg))
